@@ -6,11 +6,12 @@
     "description": "小米手环 / 手表上的斗地主，单机对局，不需要联网。\n\n· 新手 / 高级 / 专家三档场次，另有排位赛与无尽模式\n· 残局挑战、肉鸽打牌、闪电战三种玩法\n· 段位升星、成就、每日任务、赛季奖励\n· 精简主页，上下滑动选牌，点击出牌\n\n适配小米手环 9 Pro / 10 Pro。",
     "preview": [
       "media/8559.png",
+      "media/8598.png",
       "media/8560.png",
       "media/8561.png"
     ],
     "icon": "media/8578.webp",
-    "cover": "media/8574.png",
+    "cover": "media/8598.png",
     "author": [
       {
         "name": "guoxinyang",
