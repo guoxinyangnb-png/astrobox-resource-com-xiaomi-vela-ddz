@@ -1,8 +1,8 @@
 {
   "item": {
-    "id": "com.xiaomi.vela.ddz",
+    "id": "io.github.guoxinyang.ddz",
     "restype": "quick_app",
-    "name": "更好的斗地主（v15）",
+    "name": "更好斗地主",
     "description": "小米手环 / 手表上的斗地主，单机对局，不需要联网。\n\n· 新手 / 高级 / 专家三档场次，另有排位赛与无尽模式\n· 残局挑战、肉鸽打牌、闪电战三种玩法\n· 段位升星、成就、每日任务、赛季奖励\n· 精简主页，上下滑动选牌，点击出牌\n\n适配小米手环 9 Pro / 10 Pro。",
     "preview": [
       "media/8559.png",
@@ -11,7 +11,7 @@
       "media/8561.png"
     ],
     "icon": "media/8578.webp",
-    "cover": "media/8608.png",
+    "cover": "media/8624.png",
     "author": [
       {
         "name": "guoxinyang",
@@ -23,57 +23,42 @@
   "downloads": {
     "xmrw5": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_Redmi5-6.rpk",
+      "file_name": "downloads/斗地主rw.rpk",
       "versionCode": 48
     },
     "xmrw5xring": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_Redmi5-6.rpk",
+      "file_name": "downloads/斗地主rw.rpk",
       "versionCode": 48
     },
     "xmrw6": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_Redmi5-6.rpk",
+      "file_name": "downloads/斗地主rw.rpk",
       "versionCode": 48
     },
     "xmb10p": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_手环9Pro-10Pro.rpk",
+      "file_name": "downloads/斗地主pro.rpk",
       "versionCode": 48
     },
     "xmb9p": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_手环9Pro-10Pro.rpk",
+      "file_name": "downloads/斗地主pro.rpk",
       "versionCode": 48
     },
     "xmws4xring": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS5.rpk",
-      "versionCode": 48
-    },
-    "xmws3": {
-      "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS4.rpk",
-      "versionCode": 48
-    },
-    "xmws441": {
-      "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS4.rpk",
+      "file_name": "downloads/斗地主s.rpk",
       "versionCode": 48
     },
     "xmws4": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS4.rpk",
-      "versionCode": 48
-    },
-    "xmws541": {
-      "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS5.rpk",
+      "file_name": "downloads/斗地主s.rpk",
       "versionCode": 48
     },
     "xmws5": {
       "version": "15.0.0",
-      "file_name": "downloads/斗地主_WatchS5.rpk",
+      "file_name": "downloads/斗地主s.rpk",
       "versionCode": 48
     }
   },
